@@ -1,0 +1,13 @@
+# Akshar Multi-speciality Dental Clinic and Implant Centre, Chopda
+# All pages are kept private (noindex) until the business owner approves publication.
+
+User-agent: *
+Disallow: /
+
+# After the business owner approves the live domain:
+# 1. Remove the noindex meta tag from every page.
+# 2. Replace the rule above with:
+#      User-agent: *
+#      Allow: /
+# 3. Add your production domain as a line, for example:
+#      Sitemap: https://www.your-domain.com/sitemap.xml
